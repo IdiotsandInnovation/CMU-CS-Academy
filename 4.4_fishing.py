@@ -52,4 +52,3 @@ def onMouseDrag(mouseX, mouseY):
     if (fishBody.left < 140):
         pullUpFish()
         return
-
